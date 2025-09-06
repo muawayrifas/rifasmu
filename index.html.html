@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rifas MuAwaY - Grátis</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('https://i.ibb.co/ZLcvb9b/muaway-bg.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      text-shadow: 1px 1px 3px black;
+    }
+    header {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 1rem;
+      text-align: center;
+      font-size: 1.8rem;
+      color: #f5c542;
+      border-bottom: 2px solid #f5c542;
+      box-shadow: 0 0 15px #f5c542;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+    nav button {
+      background: linear-gradient(45deg, #f5c542, #ff9d00);
+      border: none;
+      padding: 0.7rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 0 10px #f5c542;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    nav button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #ff9d00;
+    }
+    section {
+      display: none;
+      padding: 2rem;
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 15px;
+      margin: 1rem;
+      box-shadow: 0 0 20px rgba(0,0,0,0.8);
+    }
+    section.active {
+      display: block;
+    }
+    .card {
+      background: rgba(34, 34, 34, 0.8);
+      border-radius: 12px;
+      padding: 1rem;
+      margin: 1.5rem 0;
+      box-shadow: 0 0 20px rgba(245, 197, 66, 0.6);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 0.5rem;
+      box-shadow: 0 0 15px #ff9d00;
+    }
+    input {
+      width: 100%;
+      padding: 0.7rem;
+      margin: 0.5rem 0;
+      border-radius: 5px;
+      border: none;
+      outline: none;
+      box-shadow: inset 0 0 5px #f5c542;
+    }
+    .btn {
+      background: linear-gradient(45deg, #f5c542, #ff9d00);
+      border: none;
+      padding: 0.8rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 0.5rem;
+      font-weight: bold;
+      box-shadow: 0 0 12px #f5c542;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px #ff9d00;
+    }
+  </style>
+</head>
+<body>
+  <header>🔥 Rifas MuAwaY - 100% Grátis 🔥</header>
+  <nav>
+    <button onclick="showSection('home')">Início</button>
+    <button onclick="showSection('login')">Login</button>
+    <button onclick="showSection('rifas')">Rifas</button>
+    <button onclick="showSection('painel')">Meu Painel</button>
+  </nav>
+
+  <section id="home" class="active">
+    <h2>Bem-vindo ao sistema de Rifas MuAwaY!</h2>
+    <p>Participe de rifas online gratuitas, com prêmios inspirados no lendário MuAwaY.</p>
+  </section>
+
+  <section id="login">
+    <h2>Entrar ou Cadastrar</h2>
+    <input type="text" placeholder="Email" />
+    <input type="password" placeholder="Senha" />
+    <button class="btn">Entrar</button>
+    <p style="margin:1rem 0;">ou</p>
+    <button class="btn">Entrar com Google</button>
+  </section>
+
+  <section id="rifas">
+    <h2>Rifas Disponíveis</h2>
+    <div class="card">
+      <img src="https://i.ibb.co/7Q2fR8P/sword-muaway.jpg" alt="Prêmio Sword of MuAwaY">
+      <h3>Rifa: Sword of MuAwaY</h3>
+      <p>Prêmio especial inspirado no jogo, uma poderosa espada lendária que brilha em chamas!</p>
+      <button class="btn">Participar</button>
+    </div>
+    <div class="card">
+      <img src="https://i.ibb.co/FH2XrtY/full-set-muaway.jpg" alt="Prêmio Full Set MuAwaY">
+      <h3>Rifa: Full Set</h3>
+      <p>Ganhe um set completo lendário, forjado para guerreiros destemidos do MuAwaY.</p>
+      <button class="btn">Participar</button>
+    </div>
+  </section>
+
+  <section id="painel">
+    <h2>Meu Painel</h2>
+    <p>Aqui você verá as rifas em que já entrou.</p>
+    <div class="card">
+      <p>Nenhuma rifa participada ainda.</p>
+    </div>
+  </section>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+</body>
+</html>
